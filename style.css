@@ -1,0 +1,629 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.main {
+    width: 100%;
+    position: relative;
+    background-color: gray;
+    display: flex;
+}
+
+.main-page {
+    width: 95%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+
+.navigation {
+    width: 5%;
+    height: 100vh;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 200px;
+    background-color: #0f1014;
+    position: fixed;
+    z-index: 30;
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+}
+
+.nav {
+    width: 100%;
+    position: absolute;
+    align-self: center;
+    top: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style-type: none;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.nav-link {
+    padding: 20px 0px;
+    opacity: .7;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.nav-1-img {
+    width: 22px;
+    height: 22px;
+}
+
+.banner {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    position: fixed;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.banner-overlay-1 {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, #16181f 20%, transparent, transparent);
+    position: absolute;
+}
+
+.banner-overlay-2 {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, #16181f 4%, transparent, transparent);
+    position: absolute;
+}
+
+.banner-img {
+    height: 100%;
+}
+
+.main-area {
+    width: 100%;
+    min-height: 300vh;
+    position: relative;
+    margin-top: 14%;
+    z-index: 10;
+}
+
+.banner-movie-detail {
+    width: 100%;
+    padding: 10px;
+}
+
+.detail {
+    width: 30%;
+    min-width: 320px;
+    height: 100%;
+    padding: 12px;
+}
+
+.title-img {
+    height: 70px;
+    width: 100%;
+}
+
+.movie-detail {
+    width: 100%;
+    display: flex;
+    font-weight: bold;
+    column-gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+    color: white;
+}
+
+.movie-detail p {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.dot {
+    width: 4px;
+    height: 4px;
+    background-color: gray;
+    display: block;
+    border-radius: 50%;
+}
+
+.badge {
+    padding: 3px 7px;
+    background-color: gray;
+    border-radius: 5px;
+}
+
+.mov-description {
+    width: 100%;
+    max-width: 500px;
+    font-weight: 500;
+    font-size: 15px;
+    margin-top: 20px;
+    color: white;
+    opacity: .7;
+}
+
+.tag {
+    font-weight: 600;
+    font-size: 17px;
+    margin-top: 20px;
+    color: white;
+}
+
+.call-to-action {
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    column-gap: 12px;
+}
+
+.cta-big {
+    padding: 17px 110px;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: hsla(0, 0%, 100%, .08);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: .4s;
+    white-space: nowrap;
+}
+
+.cta-small {
+    padding: 17px;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: hsla(0, 0%, 100%, .08);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.cta-big:hover,
+.cta-small:hover {
+    background-color: hsla(0, 0%, 100%, .3);
+    transform: scale(1.1);
+}
+
+.movies-section {
+    width: 100%;
+    padding: 20px 0px 20px 10px;
+    background-color: #0f1014;
+}
+
+.movies-section:nth-child(1) {
+    background-color: transparent;
+}
+
+.movies-section-header {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding-right: 15px;
+}
+
+.section-title {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.va {
+    font-weight: 500;
+    opacity: .7;
+    transition: .2s;
+    cursor: pointer;
+}
+
+.va:hover {
+    opacity: 1;
+}
+
+.movies {
+    width: 100%;
+    margin-top: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.swiper-left {
+    background: linear-gradient(88deg, #0f1014 0.62%, rgba(15, 16, 20, 0) 99.33%);
+    position: absolute;
+    height: 100%;
+    width: 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.swiper-right {
+    background: linear-gradient(269.25deg, #0f1014 0.62%, rgba(15, 16, 20, 0) 99.33%);
+    position: absolute;
+    height: 100%;
+    right: 0;
+    width: 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.slider {
+    display: flex;
+    width: fit-content;
+    column-gap: 8px;
+    padding: 10px;
+    transition: .8s;
+}
+
+.movie {
+    height: 315px;
+    width: 237px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    transition: .3s;
+    border-radius: 6px;
+}
+
+.movie:hover {
+    transform: scale(1.1);
+}
+
+.movie-img {
+    width: 237px;
+    margin-top: -50px;
+}
+
+.movies-top .movie {
+    width: 276px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.top {
+    margin-left: -30px;
+    width: 278px;
+    position: absolute;
+}
+
+.brands {
+    width: 100%;
+    padding: 10px 10px;
+    display: flex;
+    column-gap: 8px;
+}
+
+.brand {
+    width: 281px;
+    height: 158px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.brand:hover {
+    transform: scale(1.1);
+}
+
+.brand img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* sports section */
+
+.sports {
+    width: 100%;
+    padding: 10px 0px 10px 10px;
+    background-color: #0f1014;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.sport {
+    width: 340px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+    flex-shrink: 0;
+}
+
+.sport:hover {
+    background: hsla(0, 0%, 100%, .08);
+    transform: scale(1.03);
+    z-index: 10;
+}
+
+.sport-img {
+    width: 100%;
+    height: 191px;
+    background-color: #1a1c22;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.sport-img img {
+    width: 100%;
+    position: absolute;
+}
+
+.sport-img i {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    font-size: 20px;
+}
+
+.sports-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 5px;
+    padding: 0px 10px;
+}
+
+.sports-description {
+    font-size: 13px;
+    font-weight: 200;
+    margin-top: 5px;
+    padding: 0px 10px;
+    padding-bottom: 5px;
+    opacity: 0;
+    transition: .3s;
+    word-spacing: 2px;
+}
+
+.sport:hover .sports-description {
+    opacity: .7;
+}
+
+.pics {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    gap: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.pic {
+    width: 281px;
+    height: 158px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: .3s;
+}
+
+.pic:hover {
+    transform: scale(1.1);
+}
+
+.pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.pics-left,
+.pics-right {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.pics-left {
+    left: 0;
+    background: linear-gradient(to right, #0f1014, transparent);
+}
+
+.pics-right {
+    right: 0;
+    background: linear-gradient(to left, #0f1014, transparent);
+}
+
+.footer {
+    width: 100%;
+    background: #0f1014;
+    padding: 40px 60px;
+    margin-top: 60px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-left a {
+    text-decoration: none;
+    color: #8f98b2;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.footer-left a:hover {
+    color: #ffffff;
+}
+
+.footer-right p {
+    color: white;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-right a {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #1f212b;
+    color: white;
+    border-radius: 50%;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer-right a:hover {
+    background: #0172d2;
+}
+
+.footer-bottom {
+    margin-top: 35px;
+    border-top: 1px solid #2b2d36;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    color: #8f98b2;
+    font-size: 13px;
+    line-height: 22px;
+}
+
+/*
+  Optional hover-preview "card" component.
+  Not used on the main page yet — drop this markup onto any .movie
+  thumbnail if you want the poster-to-video hover effect there:
+
+  <div class="card">
+    <div class="img-wrapper"><img src="..." alt=""></div>
+    <div class="movie-card">
+      <video src="..." muted loop playsinline></video>
+      <img src="..." alt="">
+    </div>
+  </div>
+*/
+
+.card {
+    height: 315px;
+    width: 237px;
+    position: relative;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-wrapper {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    position: absolute;
+}
+
+.img-wrapper img {
+    width: 100%;
+    margin-top: -50px;
+}
+
+.movie-card {
+    width: 350px;
+    height: 400px;
+    position: absolute;
+    transform: scale(.6);
+    opacity: 0;
+    transition: .5s;
+    pointer-events: none;
+}
+
+.card:hover .movie-card {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.movie-card video {
+    width: 100%;
+    position: absolute;
+    border-radius: 10px;
+}
+
+.movie-card img {
+    width: 100%;
+    position: absolute;
+    transition: .3s;
+    border-radius: 10px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+    .navigation {
+        width: 60px;
+    }
+    .main-page {
+        width: calc(100% - 60px);
+        margin-left: 60px;
+    }
+    .detail {
+        width: 90%;
+        min-width: unset;
+    }
+    .cta-big {
+        padding: 15px 40px;
+    }
+}
